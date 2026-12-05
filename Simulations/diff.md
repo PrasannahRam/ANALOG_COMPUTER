@@ -1,6 +1,6 @@
 # Differentiator Circuit Simulation
 
-![Differentiator Circuit](../screenshots/differentiator_1.png)
+![Differentiator Circuit](../Screenshots/differentiator_1.png)
 # Component Justification for Active Differentiator Circuit
 
 ### 1. Active Element
