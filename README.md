@@ -26,3 +26,13 @@ The design was simulated, prototyped on breadboards, and implemented on a two-la
 
 Please refer to the `Analog_Computer_Report.pdf` folder for detailed schematics, PCB layouts, and assembly instructions.
 
+## Team Members
+
+This project was collaboratively developed by:
+
+- **Prasannah** – [GitHub Profile](https://github.com/PrasannahRam)
+- **Sathursan** – [GitHub Profile](https://github.com/Sathursan4)
+- **Naagul** – [GitHub Profile](https://github.com/Naagul-eng)
+- **Sathjaharan** – [GitHub Profile](https://github.com/Sathjaharan)
+  
+
